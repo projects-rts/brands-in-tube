@@ -1,3 +1,7 @@
+// API CREDENTIALS
+
+const PROXYCHECK_API_KEY = '91z0m5-f9999f-569085-69f027';
+
 // SET FILTER DATA
 
 const blockedCountryList = ['BR', 'RU', 'KP', 'IR'];
@@ -8,7 +12,7 @@ export async function isSuspiciousIP(ip: string): Promise<boolean> {
 
     // PROXY CHECK
 
-    const proxyCheckResponse = await fetch(`https://proxycheck.io/v2/${ip}?key=${process.env.PROXYCHECK_API_KEY}&vpn=1&asn=1`);
+    const proxyCheckResponse = await fetch(`https://proxycheck.io/v2/${ip}?key=${PROXYCHECK_API_KEY}&vpn=1&asn=1`);
     const proxyCheckData = await proxyCheckResponse.json();
 
     console.log('ProxyCheck:', proxyCheckData);

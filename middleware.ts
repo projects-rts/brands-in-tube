@@ -38,8 +38,8 @@ export function middleware(req: NextRequest) {
     const response = NextResponse.redirect(newUrl, { status: 302 });
     
     response.cookies.set({
-      name: 'xcat_valid',
-      value: paramList[catParam],
+      name: 'cat_valid',
+      value: '1',
       path: '/',
       maxAge: 60 * 60 * 72,
       httpOnly: false,

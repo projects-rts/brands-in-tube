@@ -1,5 +1,4 @@
-/* eslint-disable @typescript-eslint/no-explicit-any */
-
+import { cookies, headers } from 'next/headers';
 import { isSuspiciousIP } from '@/utils/is-suspicious-IP';
 import { isFacebookOrInstagramBrowser } from '@/utils/browser-detector';
 
@@ -12,25 +11,19 @@ function isBot(userAgent: string): boolean {
   return /bot|spider|crawler|google|bing|yandex|read-aloud|facebookexternalhit/i.test(userAgent);
 };
 
-type GetUserLayerProps = {
-  cks: any;
-  hdrs: Headers;
-};
-
-export async function getUserLayer({
-  cks,
-  hdrs,
-}: GetUserLayerProps) {
+export async function getUserLayer(): Promise<number> {
+  const cks = await cookies();
+  const hdrs = await headers();
 
   // GET HEADERS DATA
   const ip = hdrs.get('x-real-ip') || hdrs.get('x-forwarded-for') || '';
-  const url = hdrs.get('x-url') || ''; 
+  const url = hdrs.get('x-url') || '';
   const country = hdrs.get('x-vercel-ip-country') || 'BR';
   const userAgent = hdrs.get('User-Agent') || '';
   const userLanguage = hdrs.get('Accept-Language')?.toLowerCase() || "";
 
-  // GET PARAMS DATA
-  const catParam = cks.get('xcat_valid');
+  // GET PARAMS DATA (cookie igual rew-meta-v2: cat_valid = '1')
+  const catParam = cks.get('cat_valid');
   const localParam = hdrs.get('x-local-param') === 'true';
 
   console.log('HEADERS:', Object.fromEntries(hdrs.entries()));
@@ -48,8 +41,8 @@ export async function getUserLayer({
     return 1;
   };
 
-  // PARAMS FILTER
-  if (!catParam) {
+  // PARAMS FILTER (mesmo critério rew-meta-v2)
+  if (catParam?.value !== '1') {
     console.log('WHITE CONTENT: PARAMS');
     return 1;
   };

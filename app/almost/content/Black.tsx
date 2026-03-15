@@ -23,7 +23,7 @@ export default function Black() {
           <div className="font-bold">
             This offer will only be available on this page, don&apos;t miss this unique opportunity!
           </div>
-          <HotmartUpsell black={false} />
+          <HotmartUpsell black={true} />
         </div>
       </div>
     </>

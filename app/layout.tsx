@@ -32,12 +32,12 @@ export default async function Layout({
   const hdrs = await headers();
   const host = hdrs.get('x-host') || '';
   const url = hdrs.get('x-url') || '';
-  const catParam = cks.get('xcat_valid');
-  const content = catParam?.value || 'new';
+  const catParam = cks.get('cat_valid');
+  const content = catParam?.value === '1' ? 'new' : (catParam?.value || 'new');
   const params = hdrs.get('x-params') || '';
-  
-  // GET USER LAYER
-  const userLayer = await getUserLayer({ cks, hdrs });
+
+  // GET USER LAYER (sem args, lê cookies/headers dentro — igual rew-meta-v2)
+  const userLayer = await getUserLayer();
 
   // ROTAS QUE NÃO MOSTRAM ACCESS DENIED (layer 1 vê o conteúdo da página)
   const allowedPaths = ['/ready', '/almost', '/promo', '/thanks'];
