@@ -14,7 +14,7 @@ import {
 import Link from "next/link";
 import ConfettiEffect from "@/components/confetti";
 
-const CHECKOUT_URL = "https://teu_link_de_checkout_aqui";
+const CHECKOUT_URL = "https://pay.hotmart.com/M104904895L?off=ydose27t";
 
 export default function AccessDenied() {
   const features = [

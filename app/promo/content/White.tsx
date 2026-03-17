@@ -8,7 +8,7 @@ import Progress from "@/components/progress";
 import Button from "@/components/button";
 import { CheckCheck, Loader2 } from "lucide-react";
 
-const CHECKOUT_LINK = "https://teu_link_de_checkout_aqui";
+const CHECKOUT_LINK = "https://pay.hotmart.com/M104904895L?off=hkic9tvp";
 
 export default function White() {
   const { promoLink } = useLayer();

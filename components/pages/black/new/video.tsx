@@ -17,9 +17,9 @@ export default function Page() {
 
   // SET CONTENT DATA
   const VSL = VSLBlackNew;
-  const videoId = "68ffb7d22ad758e3709e1303";
+  const videoId = "69b3663c243e791f072a07e7";
   const backLink = `https://${host}/promo`;
-  const checkoutLink = "https://teu_link_de_checkout_aqui";
+  const checkoutLink = "https://pay.hotmart.com/M104904895L?off=ydose27t";
   const pitchTime = 780;
 
   // VIDEO VERIFY
