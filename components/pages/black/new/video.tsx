@@ -20,7 +20,7 @@ export default function Page() {
   const videoId = "69b3663c243e791f072a07e7";
   const backLink = `https://${host}/promo`;
   const checkoutLink = "https://pay.hotmart.com/M104904895L?off=ydose27t";
-  const pitchTime = 600;
+  const pitchTime = 705;
 
   // VIDEO VERIFY
   useEffect(() => {
