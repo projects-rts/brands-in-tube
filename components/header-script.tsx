@@ -1,7 +1,7 @@
 import Script from "next/script";
 
 const idList: Record<string, string> = {
-  new: "68d2918cf1f6ffb0ac84056b",
+  new: "69b8cd05d29d86e17969065b",
 };
 
 export default function HeaderScript({ content }: { content: string }) {
