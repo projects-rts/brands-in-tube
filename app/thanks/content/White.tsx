@@ -97,8 +97,8 @@ export default function White() {
             <p>
               —{" "}
               <strong className="text-green-400 hover:underline">
-                <Link href="mailto:ayuda@ayudarewards.com">
-                  ayuda@ayudarewards.com
+                <Link href="mailto:supportreviewmarket@gmail.com">
+                  supportreviewmarket@gmail.com
                 </Link>
               </strong>
             </p>
@@ -117,11 +117,11 @@ export default function White() {
                 Want to go straight to your members area? Click the link below.
               </p>
               <p className="text-slate-300">
-                Don&apos;t forget to check your email inbox to{" "}
-                <u className="text-green-400">find your login and password</u>.
+                Log in with the <strong className="text-white">email you used for your purchase</strong> and the default password:{" "}
+                <strong className="text-green-400">123456</strong>.
               </p>
               <Link
-                href="https://you-rewards.memberkit.com.br/"
+                href="https://reviewmarket.xmembers.com/"
                 className="bg-green-600 hover:bg-green-700 text-white text-sm text-center font-extrabold rounded-lg mt-3 p-3 transition-colors"
               >
                 ✅ Click here to access the members area now!

@@ -7,9 +7,9 @@ import HotmartUpsell from "@/components/hotmart-upsell";
 
 export default function White() {
   const benefits = [
-    "Full Access, Forever: Every current module plus all future updates included at no additional cost.",
-    "Dedicated Support: Continuous access to our private community and ongoing mentorship.",
-    "Price Lock Guarantee: Secure today's rate and never be affected by future price increases.",
+    "Course of Tools: Get access to a complete course with the best tools to accelerate your development and results.",
+    "Lifetime Access: Everything included — current modules, future updates, and new tools — forever, at no extra cost.",
+    "Private Community & Support: Ongoing mentorship and direct access to our exclusive community of creators.",
   ];
 
   return (
@@ -132,24 +132,27 @@ export default function White() {
                         "linear-gradient(135deg, #F59E0B 0%, #FCD34D 40%, #D97706 100%)",
                     }}
                   >
-                    Own It Forever
+                    Tools That Speed Up Your Growth
                   </span>
                 </h2>
 
                 <p className="text-xl md:text-2xl text-slate-300 font-light">
-                  One decision. Lifetime access. No recurring fees.
+                  One investment. Lifetime access. Faster results.
                 </p>
               </div>
 
               {/* Main Offer Text */}
               <div className="space-y-4 text-slate-300 leading-relaxed">
                 <p className="text-lg">
-                  Upgrade to{" "}
+                  Get access to a{" "}
                   <span className="font-semibold" style={{ color: "#F59E0B" }}>
-                    Faceless Channels — Lifetime Access
+                    complete course of tools
                   </span>{" "}
-                  today and never worry about renewals again. With a single
-                  one-time enrollment, you get:
+                  designed to accelerate your development — and on top of that, secure{" "}
+                  <span className="font-semibold" style={{ color: "#F59E0B" }}>
+                    lifetime access to everything
+                  </span>
+                  , with no renewals or extra fees. With a single one-time enrollment, you get:
                 </p>
 
                 {/* Benefits List */}
@@ -190,7 +193,7 @@ export default function White() {
                 </div>
 
                 <p className="text-lg font-medium text-white pt-2">
-                  Join once. Learn at your own pace. Grow without limits.
+                  The right tools change everything. Get them now and grow faster than ever.
                 </p>
               </div>
 
