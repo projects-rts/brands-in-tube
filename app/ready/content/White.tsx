@@ -60,7 +60,7 @@ export default function White() {
             className="text-sm font-semibold text-center"
             style={{ color: "#67E8F9" }}
           >
-            Don't skip this — exclusive upgrade available for the next few minutes only.
+            Don&apos;t skip this — exclusive upgrade available for the next few minutes only.
           </div>
         </div>
       </div>

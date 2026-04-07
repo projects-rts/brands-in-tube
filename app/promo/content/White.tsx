@@ -68,7 +68,7 @@ export default function White() {
       >
         <div className="mx-auto px-4 sm:px-6 py-4 font-medium">
           <div className="text-sm font-semibold text-center" style={{ color: "#67E8F9" }}>
-            Exclusive offer — reserved only for you. Don't close this page.
+            Exclusive offer — reserved only for you. Don&apos;t close this page.
           </div>
         </div>
       </div>
@@ -208,7 +208,7 @@ export default function White() {
                 </div>
 
                 <p className="text-lg font-medium text-white pt-2">
-                  This is your moment. Don't let it pass.
+                  This is your moment. Don&apos;t let it pass.
                 </p>
               </div>
 
