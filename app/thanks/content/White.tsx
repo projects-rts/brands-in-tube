@@ -7,15 +7,15 @@ export default function White() {
   return (
     <div
       className="min-h-svh w-full text-white relative overflow-x-hidden overflow-y-auto"
-      style={{ backgroundColor: "#080C18" }}
+      style={{ backgroundColor: "#030F18" }}
     >
       {/* Animated background grid */}
       <div className="absolute inset-0 opacity-15 pointer-events-none">
         <div
           className="absolute inset-0"
           style={{
-            backgroundImage: `linear-gradient(rgba(139,92,246,0.15) 1px, transparent 1px),
-                            linear-gradient(90deg, rgba(139,92,246,0.15) 1px, transparent 1px)`,
+            backgroundImage: `linear-gradient(rgba(6,182,212,0.15) 1px, transparent 1px),
+                            linear-gradient(90deg, rgba(6,182,212,0.15) 1px, transparent 1px)`,
             backgroundSize: "60px 60px",
           }}
         />
@@ -26,7 +26,7 @@ export default function White() {
         className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] pointer-events-none"
         style={{
           background:
-            "radial-gradient(ellipse at top, rgba(139,92,246,0.25) 0%, transparent 70%)",
+            "radial-gradient(ellipse at top, rgba(6,182,212,0.25) 0%, transparent 70%)",
         }}
       />
 
@@ -35,7 +35,7 @@ export default function White() {
         className="absolute top-0 left-0 w-full h-[2px] pointer-events-none"
         style={{
           background:
-            "linear-gradient(90deg, transparent, #F59E0B, #D97706, #F59E0B, transparent)",
+            "linear-gradient(90deg, transparent, #06B6D4, #0891B2, #06B6D4, transparent)",
         }}
       />
 
@@ -56,23 +56,23 @@ export default function White() {
           transition={{ duration: 0.5 }}
           className="w-full relative rounded-2xl p-6 md:p-8 backdrop-blur-sm"
           style={{
-            border: "1px solid rgba(139,92,246,0.25)",
+            border: "1px solid rgba(6,182,212,0.25)",
             background:
-              "linear-gradient(135deg, rgba(139,92,246,0.07) 0%, rgba(8,12,24,0.9) 100%)",
+              "linear-gradient(135deg, rgba(6,182,212,0.07) 0%, rgba(3,15,24,0.9) 100%)",
           }}
         >
           <div
             className="absolute inset-0 rounded-2xl pointer-events-none"
             style={{
               background:
-                "radial-gradient(ellipse at top left, rgba(245,158,11,0.06) 0%, transparent 60%)",
+                "radial-gradient(ellipse at top left, rgba(6,182,212,0.06) 0%, transparent 60%)",
             }}
           />
           <div className="relative z-10 flex flex-col gap-5 text-base font-medium text-slate-300 leading-relaxed">
             <span className="text-2xl font-semibold text-center text-white block">
               Welcome aboard!
             </span>
-            <p>Your access has already been released!</p>
+            <p>Your access is live and ready!</p>
             <p>
               The next step is to{" "}
               <u className="text-green-400">
@@ -104,7 +104,7 @@ export default function White() {
             </p>
             <p>We will get back to you right away and guide you through everything.</p>
             <p className="text-white">
-              See you on the platform — let&apos;s get started!
+              See you inside — let&apos;s build something great!
             </p>
             <div
               className="flex flex-col gap-4 rounded-2xl text-sm text-center mt-4 p-6"

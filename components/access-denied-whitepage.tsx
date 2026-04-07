@@ -79,15 +79,15 @@ export default function AccessDenied() {
   return (
     <div
       className="w-full h-svh text-white relative overflow-x-hidden overflow-y-auto"
-      style={{ backgroundColor: "#080C18" }}
+      style={{ backgroundColor: "#030F18" }}
     >
       {/* Animated background grid */}
       <div className="absolute inset-0 opacity-15 pointer-events-none">
         <div
           className="absolute inset-0"
           style={{
-            backgroundImage: `linear-gradient(rgba(139,92,246,0.15) 1px, transparent 1px),
-                            linear-gradient(90deg, rgba(139,92,246,0.15) 1px, transparent 1px)`,
+            backgroundImage: `linear-gradient(rgba(6,182,212,0.15) 1px, transparent 1px),
+                            linear-gradient(90deg, rgba(6,182,212,0.15) 1px, transparent 1px)`,
             backgroundSize: "60px 60px",
           }}
         />
@@ -98,7 +98,7 @@ export default function AccessDenied() {
         className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] pointer-events-none"
         style={{
           background:
-            "radial-gradient(ellipse at top, rgba(139,92,246,0.25) 0%, transparent 70%)",
+            "radial-gradient(ellipse at top, rgba(6,182,212,0.25) 0%, transparent 70%)",
         }}
       />
 
@@ -107,7 +107,7 @@ export default function AccessDenied() {
         className="absolute top-0 left-0 w-full h-[2px] pointer-events-none"
         style={{
           background:
-            "linear-gradient(90deg, transparent, #F59E0B, #D97706, #F59E0B, transparent)",
+            "linear-gradient(90deg, transparent, #06B6D4, #0891B2, #06B6D4, transparent)",
         }}
       />
 
@@ -128,19 +128,19 @@ export default function AccessDenied() {
                 transition={{ delay: 0.2 }}
                 className="inline-flex items-center gap-2 px-4 py-2 rounded-full backdrop-blur-sm"
                 style={{
-                  border: "1px solid rgba(245,158,11,0.5)",
-                  backgroundColor: "rgba(245,158,11,0.1)",
+                  border: "1px solid rgba(6,182,212,0.5)",
+                  backgroundColor: "rgba(6,182,212,0.1)",
                 }}
               >
                 <span
                   className="h-2 w-2 rounded-full animate-pulse"
-                  style={{ backgroundColor: "#F59E0B" }}
+                  style={{ backgroundColor: "#06B6D4" }}
                 />
                 <span
                   className="text-sm font-medium"
-                  style={{ color: "#FCD34D" }}
+                  style={{ color: "#67E8F9" }}
                 >
-                  ELITE CREATOR PROGRAM
+                  FACELESS CREATOR PROGRAM
                 </span>
               </motion.div>
 
@@ -151,7 +151,7 @@ export default function AccessDenied() {
                   className="bg-clip-text text-transparent"
                   style={{
                     backgroundImage:
-                      "linear-gradient(135deg, #F59E0B 0%, #FCD34D 40%, #D97706 100%)",
+                      "linear-gradient(135deg, #06B6D4 0%, #67E8F9 40%, #0891B2 100%)",
                   }}
                 >
                   FACELESS BRAND
@@ -159,9 +159,9 @@ export default function AccessDenied() {
               </h1>
 
               <p className="text-xl md:text-2xl text-slate-300 max-w-3xl mx-auto font-light leading-relaxed">
-                Build an audience that grows with consistency and strategy —{" "}
-                <span className="font-semibold" style={{ color: "#F59E0B" }}>
-                  without ever showing your face.
+                Grow a real audience with proven strategy —{" "}
+                <span className="font-semibold" style={{ color: "#06B6D4" }}>
+                  no camera, no face, no excuses.
                 </span>
               </p>
 
@@ -177,16 +177,16 @@ export default function AccessDenied() {
                   className="group relative inline-flex items-center gap-3 px-8 py-4 font-bold text-lg rounded-lg transition-all duration-300 transform hover:scale-105"
                   style={{
                     background:
-                      "linear-gradient(135deg, #F59E0B 0%, #D97706 100%)",
-                    color: "#0D0F1A",
-                    boxShadow: "0 0 40px rgba(245,158,11,0.4)",
+                      "linear-gradient(135deg, #06B6D4 0%, #0891B2 100%)",
+                    color: "#030F18",
+                    boxShadow: "0 0 40px rgba(6,182,212,0.4)",
                   }}
                 >
-                  <span>CLAIM YOUR SPOT NOW</span>
+                  <span>START BUILDING TODAY</span>
                   <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
                   <div
                     className="absolute inset-0 rounded-lg opacity-50 group-hover:opacity-75 transition-opacity -z-10 blur-xl"
-                    style={{ backgroundColor: "#F59E0B" }}
+                    style={{ backgroundColor: "#06B6D4" }}
                   />
                 </button>
               </motion.div>
@@ -197,7 +197,7 @@ export default function AccessDenied() {
         {/* FEATURES GRID */}
         <section
           className="relative z-10 w-full py-20"
-          style={{ borderTop: "1px solid rgba(139,92,246,0.2)" }}
+          style={{ borderTop: "1px solid rgba(6,182,212,0.2)" }}
         >
           <div className="max-w-7xl mx-auto px-6">
             <motion.div
@@ -207,19 +207,19 @@ export default function AccessDenied() {
               className="text-center mb-16"
             >
               <h2 className="text-4xl md:text-5xl font-bold mb-4">
-                Everything You&apos;ll{" "}
+                What You&apos;ll{" "}
                 <span
                   className="bg-clip-text text-transparent"
                   style={{
                     backgroundImage:
-                      "linear-gradient(135deg, #F59E0B, #FCD34D)",
+                      "linear-gradient(135deg, #06B6D4, #67E8F9)",
                   }}
                 >
-                  Unlock
+                  Master
                 </span>
               </h2>
               <p className="text-slate-400 text-lg">
-                The exact system top faceless creators use to scale to millions of views
+                The complete blueprint used by top faceless creators to reach millions
               </p>
             </motion.div>
 
@@ -235,34 +235,34 @@ export default function AccessDenied() {
                     transition={{ delay: index * 0.1 }}
                     className="group relative p-6 rounded-xl transition-all duration-300"
                     style={{
-                      border: "1px solid rgba(139,92,246,0.2)",
+                      border: "1px solid rgba(6,182,212,0.2)",
                       background:
-                        "linear-gradient(135deg, rgba(139,92,246,0.05) 0%, rgba(8,12,24,0.8) 100%)",
+                        "linear-gradient(135deg, rgba(6,182,212,0.05) 0%, rgba(3,15,24,0.8) 100%)",
                     }}
                     onMouseEnter={(e) => {
                       (e.currentTarget as HTMLDivElement).style.border =
-                        "1px solid rgba(245,158,11,0.5)";
+                        "1px solid rgba(6,182,212,0.5)";
                       (e.currentTarget as HTMLDivElement).style.background =
-                        "linear-gradient(135deg, rgba(245,158,11,0.08) 0%, rgba(8,12,24,0.9) 100%)";
+                        "linear-gradient(135deg, rgba(6,182,212,0.08) 0%, rgba(3,15,24,0.9) 100%)";
                     }}
                     onMouseLeave={(e) => {
                       (e.currentTarget as HTMLDivElement).style.border =
-                        "1px solid rgba(139,92,246,0.2)";
+                        "1px solid rgba(6,182,212,0.2)";
                       (e.currentTarget as HTMLDivElement).style.background =
-                        "linear-gradient(135deg, rgba(139,92,246,0.05) 0%, rgba(8,12,24,0.8) 100%)";
+                        "linear-gradient(135deg, rgba(6,182,212,0.05) 0%, rgba(3,15,24,0.8) 100%)";
                     }}
                   >
                     <div className="relative z-10">
                       <div
                         className="inline-flex p-3 rounded-lg mb-4"
                         style={{
-                          backgroundColor: "rgba(245,158,11,0.15)",
-                          border: "1px solid rgba(245,158,11,0.3)",
+                          backgroundColor: "rgba(6,182,212,0.15)",
+                          border: "1px solid rgba(6,182,212,0.3)",
                         }}
                       >
                         <Icon
                           className="w-6 h-6"
-                          style={{ color: "#F59E0B" }}
+                          style={{ color: "#06B6D4" }}
                         />
                       </div>
                       <h3 className="text-xl font-bold mb-2 text-white">
@@ -282,7 +282,7 @@ export default function AccessDenied() {
         {/* BENEFITS LIST */}
         <section
           className="relative z-10 w-full py-20"
-          style={{ borderTop: "1px solid rgba(139,92,246,0.2)" }}
+          style={{ borderTop: "1px solid rgba(6,182,212,0.2)" }}
         >
           <div className="max-w-6xl mx-auto px-6">
             <motion.div
@@ -292,19 +292,19 @@ export default function AccessDenied() {
               className="text-center mb-16"
             >
               <h2 className="text-4xl md:text-5xl font-bold mb-4">
-                Your Complete{" "}
+                Everything You&apos;ll{" "}
                 <span
                   className="bg-clip-text text-transparent"
                   style={{
                     backgroundImage:
-                      "linear-gradient(135deg, #F59E0B, #FCD34D)",
+                      "linear-gradient(135deg, #06B6D4, #67E8F9)",
                   }}
                 >
-                  Growth Roadmap
+                  Learn Inside
                 </span>
               </h2>
               <p className="text-slate-400 text-lg">
-                Every skill and strategy you gain inside the program
+                Master every skill you need to build and scale your channel
               </p>
             </motion.div>
 
@@ -318,25 +318,25 @@ export default function AccessDenied() {
                   transition={{ delay: index * 0.05 }}
                   className="flex items-start gap-4 p-4 rounded-lg transition-all duration-300"
                   style={{
-                    border: "1px solid rgba(139,92,246,0.15)",
-                    backgroundColor: "rgba(139,92,246,0.04)",
+                    border: "1px solid rgba(6,182,212,0.15)",
+                    backgroundColor: "rgba(6,182,212,0.04)",
                   }}
                   onMouseEnter={(e) => {
                     (e.currentTarget as HTMLDivElement).style.border =
-                      "1px solid rgba(245,158,11,0.4)";
+                      "1px solid rgba(6,182,212,0.4)";
                     (e.currentTarget as HTMLDivElement).style.backgroundColor =
-                      "rgba(245,158,11,0.05)";
+                      "rgba(6,182,212,0.05)";
                   }}
                   onMouseLeave={(e) => {
                     (e.currentTarget as HTMLDivElement).style.border =
-                      "1px solid rgba(139,92,246,0.15)";
+                      "1px solid rgba(6,182,212,0.15)";
                     (e.currentTarget as HTMLDivElement).style.backgroundColor =
-                      "rgba(139,92,246,0.04)";
+                      "rgba(6,182,212,0.04)";
                   }}
                 >
                   <CheckCircle2
                     className="flex-shrink-0 w-5 h-5 mt-0.5"
-                    style={{ color: "#F59E0B" }}
+                    style={{ color: "#06B6D4" }}
                   />
                   <p className="text-slate-300 leading-relaxed">{benefit}</p>
                 </motion.div>
@@ -348,14 +348,14 @@ export default function AccessDenied() {
         {/* FINAL CTA */}
         <section
           className="relative z-10 w-full py-20"
-          style={{ borderTop: "1px solid rgba(139,92,246,0.2)" }}
+          style={{ borderTop: "1px solid rgba(6,182,212,0.2)" }}
         >
           {/* Purple glow behind CTA */}
           <div
             className="absolute inset-0 pointer-events-none"
             style={{
               background:
-                "radial-gradient(ellipse at center, rgba(139,92,246,0.15) 0%, transparent 70%)",
+                "radial-gradient(ellipse at center, rgba(6,182,212,0.15) 0%, transparent 70%)",
             }}
           />
           <div className="max-w-4xl mx-auto px-6 text-center space-y-8 relative z-10">
@@ -371,17 +371,17 @@ export default function AccessDenied() {
                   className="bg-clip-text text-transparent"
                   style={{
                     backgroundImage:
-                      "linear-gradient(135deg, #F59E0B 0%, #FCD34D 50%, #D97706 100%)",
+                      "linear-gradient(135deg, #06B6D4 0%, #67E8F9 50%, #0891B2 100%)",
                   }}
                 >
-                  Your Rules.
+                  Your Brand.
                 </span>
                 <br />
-                Start Building Today.
+                Your Future Starts Now.
               </h2>
               <p className="text-xl text-slate-400 max-w-2xl mx-auto">
-                Thousands of creators have already built successful faceless channels
-                with this exact system. Your turn starts now.
+                Thousands of creators are already building profitable faceless channels
+                with this exact blueprint. Now it&apos;s your turn.
               </p>
 
               <div className="pt-8">
@@ -390,23 +390,23 @@ export default function AccessDenied() {
                   className="group relative inline-flex items-center gap-3 px-10 py-5 font-bold text-xl rounded-xl transition-all duration-300 transform hover:scale-105"
                   style={{
                     background:
-                      "linear-gradient(135deg, #F59E0B 0%, #FBBF24 50%, #D97706 100%)",
-                    color: "#0D0F1A",
+                      "linear-gradient(135deg, #06B6D4 0%, #FBBF24 50%, #0891B2 100%)",
+                    color: "#030F18",
                     boxShadow:
-                      "0 0 60px rgba(245,158,11,0.5), 0 20px 40px rgba(245,158,11,0.2)",
+                      "0 0 60px rgba(6,182,212,0.5), 0 20px 40px rgba(6,182,212,0.2)",
                   }}
                 >
-                  <span>JOIN THE PROGRAM NOW</span>
+                  <span>CLAIM MY ACCESS NOW</span>
                   <ArrowRight className="w-6 h-6 group-hover:translate-x-2 transition-transform" />
                   <div
                     className="absolute inset-0 rounded-xl opacity-60 group-hover:opacity-80 transition-opacity -z-10 blur-2xl"
-                    style={{ backgroundColor: "#F59E0B" }}
+                    style={{ backgroundColor: "#06B6D4" }}
                   />
                 </button>
               </div>
 
               <p className="text-sm text-slate-500 pt-4">
-                Spots are limited — secure yours before the price goes up
+                Limited spots available — lock in your access now
               </p>
             </motion.div>
           </div>
@@ -417,14 +417,14 @@ export default function AccessDenied() {
 
       <footer
         className="relative z-10 w-full py-8 px-4"
-        style={{ backgroundColor: "#050709" }}
+        style={{ backgroundColor: "#020810" }}
       >
         {/* Gold divider line (footer boundary) */}
         <div
           className="absolute top-0 left-0 w-full h-[1px] pointer-events-none"
           style={{
             background:
-              "linear-gradient(90deg, transparent, rgba(245,158,11,0.6), transparent)",
+              "linear-gradient(90deg, transparent, rgba(6,182,212,0.6), transparent)",
           }}
         />
         <div className="max-w-3xl mx-auto text-center space-y-4">
