@@ -7,9 +7,8 @@ import HotmartUpsell from "@/components/hotmart-upsell";
 
 export default function White() {
   const benefits = [
-    "Course of Tools: Get access to a complete course with the best tools to accelerate your development and results.",
-    "Lifetime Access: Everything included — current modules, future updates, and new tools — forever, at no extra cost.",
-    "Private Community & Support: Ongoing mentorship and direct access to our exclusive community of creators.",
+    "AI Tools in Practice: Practical tutorials on ChatGPT, Gemini, AI image generators, video creation platforms, automation extensions, and more.",
+    "Simple & Scalable Systems: Real-world workflows to create content faster, automate repetitive tasks, and build scalable systems without unnecessary complexity.",
   ];
 
   return (
@@ -132,12 +131,12 @@ export default function White() {
                         "linear-gradient(135deg, #06B6D4 0%, #67E8F9 40%, #0891B2 100%)",
                     }}
                   >
-                    Tools That Speed Up Your Growth
+                    Growth Tools
                   </span>
                 </h2>
 
                 <p className="text-xl md:text-2xl text-slate-300 font-light">
-                  One investment. Lifetime access. Faster results.
+                  AI tools and workflows to simplify content creation and scale your online presence.
                 </p>
               </div>
 
@@ -146,13 +145,9 @@ export default function White() {
                 <p className="text-lg">
                   Get access to a{" "}
                   <span className="font-semibold" style={{ color: "#06B6D4" }}>
-                    complete course of tools
+                    curated toolkit for creators and digital entrepreneurs
                   </span>{" "}
-                  designed to accelerate your development — and on top of that, secure{" "}
-                  <span className="font-semibold" style={{ color: "#06B6D4" }}>
-                    lifetime access to everything
-                  </span>
-                  , with no renewals or extra fees. With a single one-time enrollment, you get:
+                  — practical tutorials on the most powerful AI tools available today. Whether you&apos;re starting from scratch or optimizing your current process, with a single one-time enrollment you get:
                 </p>
 
                 {/* Benefits List */}
@@ -193,7 +188,7 @@ export default function White() {
                 </div>
 
                 <p className="text-lg font-medium text-white pt-2">
-                  The right tools change everything. Get them now and grow faster than ever.
+                  The right AI tools change how fast you create, automate, and scale — get them now.
                 </p>
               </div>
 

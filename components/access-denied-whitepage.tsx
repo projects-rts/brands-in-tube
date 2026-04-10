@@ -19,61 +19,60 @@ const CHECKOUT_URL = "https://pay.hotmart.com/M104904895L?off=ydose27t";
 export default function AccessDenied() {
   const features = [
     {
-      icon: Zap,
-      title: "Automate Your Growth Engine",
+      icon: Sparkles,
+      title: "Generate Content Ideas with AI",
       description:
-        "Set up systems that publish, rank, and grow your audience consistently — without showing your face",
+        "Use AI tools to find great video ideas consistently — no brainstorming, no creative blocks",
     },
     {
-      icon: Target,
-      title: "Build a Magnetic Channel Identity",
+      icon: Zap,
+      title: "Write Scripts in Minutes",
       description:
-        "Craft a brand so compelling that viewers hit subscribe on their very first visit",
+        "Turn your ideas into ready-to-use scripts using AI — fast, simple, and structured for engagement",
     },
     {
       icon: Rocket,
-      title: "Create Pro Content in Minutes",
+      title: "Turn Scripts into Videos",
       description:
-        "Master Canva workflows to produce scroll-stopping Shorts and Videos faster than ever",
-    },
-    {
-      icon: TrendingUp,
-      title: "Ride Every Trend Before It Peaks",
-      description:
-        "Spot viral sounds and concepts early and ride waves of millions of views",
-    },
-    {
-      icon: Sparkles,
-      title: "Engineer Virality on Demand",
-      description:
-        "Apply the exact frameworks that turn ordinary videos into viral hits with thousands of views",
+        "Learn how to produce complete videos from your scripts using simple, beginner-friendly tools",
     },
     {
       icon: Shield,
-      title: "Protect Your Channel's Future",
+      title: "Add Professional Voiceovers",
       description:
-        "Avoid the hidden mistakes that get channels banned, penalized, or permanently shadowbanned",
+        "Apply clear, natural-sounding voiceovers to your videos without recording your own voice",
+    },
+    {
+      icon: Target,
+      title: "Design Thumbnails That Get Clicks",
+      description:
+        "Create attractive thumbnails quickly using straightforward design tools — no design skills needed",
+    },
+    {
+      icon: TrendingUp,
+      title: "Optimize for Better Visibility",
+      description:
+        "Apply simple SEO and optimization steps to help your videos get found by the right audience",
     },
   ];
 
   const benefits = [
-    "Build a fully automated faceless YouTube channel from scratch — zero filming required",
-    "Craft a channel profile so compelling it converts casual viewers into loyal subscribers",
-    "Produce unlimited Shorts and long-form videos using Canva in under 30 minutes",
-    "Stay ahead of the algorithm with real-time trend intelligence and content signals",
-    "Find and leverage trending audio and viral hooks before they saturate the platform",
-    "Engineer videos built for millions of views using proven virality frameworks",
-    "Build a bulletproof content calendar that keeps your channel growing consistently",
-    "Design a complete Instagram brand kit — profile photos, banners, and highlight covers",
-    "Use ChatGPT as your personal scriptwriter to produce engaging scripts in seconds",
-    "Navigate every algorithm update without losing momentum or risking your account",
-    "Crack the YouTube Home Feed algorithm and get your videos recommended at scale",
-    "Access insider strategies that top 1% creators keep off public forums and communities",
-    "Deploy advanced features and settings that give you a competitive edge overnight",
-    "Dominate YouTube search results with proven SEO tactics that drive organic traffic",
-    "Stand out in oversaturated niches using positioning strategies that cut through the noise",
-    "Scale your Shorts strategy into a consistent top-of-funnel traffic machine",
-    "Leverage AI tools end-to-end — from ideation to script to publish — in record time",
+    "Follow a clear step-by-step workflow from idea to published video",
+    "Generate content ideas consistently using AI — never run out of topics",
+    "Write engaging scripts in minutes without starting from a blank page",
+    "Produce complete YouTube videos using simple, accessible tools",
+    "Add professional-quality voiceovers without recording your own voice",
+    "Design thumbnails that attract clicks — even with zero design experience",
+    "Optimize your titles, descriptions, and tags for better search visibility",
+    "Build a structured publishing routine you can repeat for every video",
+    "Use AI from ideation to script to final video — all in one workflow",
+    "Create content without advanced technical skills or complex software",
+    "Produce and upload videos consistently with a reliable, efficient system",
+    "Learn at your own pace with practical, hands-on lessons",
+    "Apply the exact process shown in each lesson — no guessing involved",
+    "Start creating content without expensive equipment or a big team",
+    "Understand how to structure videos that keep viewers watching",
+    "Build confidence in your workflow by following a proven step-by-step method",
   ];
 
   return (
@@ -140,12 +139,12 @@ export default function AccessDenied() {
                   className="text-sm font-medium"
                   style={{ color: "#67E8F9" }}
                 >
-                  FACELESS CREATOR PROGRAM
+                  YOUTUBE SIMPLE ONLINE WORKFLOW
                 </span>
               </motion.div>
 
               <h1 className="text-5xl md:text-7xl font-black tracking-tight">
-                <span className="text-white">BUILD YOUR</span>
+                <span className="text-white">CREATE YOUTUBE VIDEOS</span>
                 <br />
                 <span
                   className="bg-clip-text text-transparent"
@@ -154,14 +153,14 @@ export default function AccessDenied() {
                       "linear-gradient(135deg, #06B6D4 0%, #67E8F9 40%, #0891B2 100%)",
                   }}
                 >
-                  FACELESS BRAND
+                  THE SIMPLE WAY
                 </span>
               </h1>
 
               <p className="text-xl md:text-2xl text-slate-300 max-w-3xl mx-auto font-light leading-relaxed">
-                Grow a real audience with proven strategy —{" "}
+                A step-by-step workflow to produce and publish YouTube videos using simple tools and AI —{" "}
                 <span className="font-semibold" style={{ color: "#06B6D4" }}>
-                  no camera, no face, no excuses.
+                  no advanced skills, no complex setup.
                 </span>
               </p>
 
@@ -182,7 +181,7 @@ export default function AccessDenied() {
                     boxShadow: "0 0 40px rgba(6,182,212,0.4)",
                   }}
                 >
-                  <span>START BUILDING TODAY</span>
+                  <span>GET INSTANT ACCESS</span>
                   <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
                   <div
                     className="absolute inset-0 rounded-lg opacity-50 group-hover:opacity-75 transition-opacity -z-10 blur-xl"
@@ -215,11 +214,11 @@ export default function AccessDenied() {
                       "linear-gradient(135deg, #06B6D4, #67E8F9)",
                   }}
                 >
-                  Master
+                  Learn
                 </span>
               </h2>
               <p className="text-slate-400 text-lg">
-                The complete blueprint used by top faceless creators to reach millions
+                The complete workflow — from idea to published video — using simple tools and AI
               </p>
             </motion.div>
 
@@ -292,7 +291,7 @@ export default function AccessDenied() {
               className="text-center mb-16"
             >
               <h2 className="text-4xl md:text-5xl font-bold mb-4">
-                Everything You&apos;ll{" "}
+                Everything{" "}
                 <span
                   className="bg-clip-text text-transparent"
                   style={{
@@ -300,11 +299,11 @@ export default function AccessDenied() {
                       "linear-gradient(135deg, #06B6D4, #67E8F9)",
                   }}
                 >
-                  Learn Inside
+                  Inside the Program
                 </span>
               </h2>
               <p className="text-slate-400 text-lg">
-                Master every skill you need to build and scale your channel
+                Every skill you need to create and publish YouTube videos consistently
               </p>
             </motion.div>
 
@@ -366,7 +365,7 @@ export default function AccessDenied() {
               className="space-y-6"
             >
               <h2 className="text-4xl md:text-6xl font-black">
-                Your Channel.{" "}
+                Simple Workflow.{" "}
                 <span
                   className="bg-clip-text text-transparent"
                   style={{
@@ -374,14 +373,14 @@ export default function AccessDenied() {
                       "linear-gradient(135deg, #06B6D4 0%, #67E8F9 50%, #0891B2 100%)",
                   }}
                 >
-                  Your Brand.
+                  Real Results.
                 </span>
                 <br />
-                Your Future Starts Now.
+                Start Creating Today.
               </h2>
               <p className="text-xl text-slate-400 max-w-2xl mx-auto">
-                Thousands of creators are already building profitable faceless channels
-                with this exact blueprint. Now it&apos;s your turn.
+                Beginners are already using this step-by-step workflow to produce and publish
+                YouTube videos consistently — without advanced skills or complex setups.
               </p>
 
               <div className="pt-8">
@@ -396,7 +395,7 @@ export default function AccessDenied() {
                       "0 0 60px rgba(6,182,212,0.5), 0 20px 40px rgba(6,182,212,0.2)",
                   }}
                 >
-                  <span>CLAIM MY ACCESS NOW</span>
+                  <span>START THE WORKFLOW NOW</span>
                   <ArrowRight className="w-6 h-6 group-hover:translate-x-2 transition-transform" />
                   <div
                     className="absolute inset-0 rounded-xl opacity-60 group-hover:opacity-80 transition-opacity -z-10 blur-2xl"
